@@ -285,6 +285,7 @@
 
 ### Python
 
+- [TWZRD Agent Intel](https://pypi.org/project/twzrd-agent-intel/) - Trust + receipt layer MCP server for AI agents. Pre-dispatch trust gating, on-chain scoring, and signed trust receipts via x402 micropayment. PyPI: `pip install twzrd-agent-intel`. Zero-install endpoint: `https://intel.twzrd.xyz/mcp`.
 - [GPTCache](https://github.com/zilliztech/GPTCache) - Semantic cache to store responses from LLM queries.
 - [knowledge-gpt](https://github.com/geeks-of-data/knowledge-gpt) - Extract knowledge from information sources.
 
